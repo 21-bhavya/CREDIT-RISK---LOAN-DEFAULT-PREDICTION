@@ -1,3 +1,5 @@
+**CREDIT-RISK-LOAN-DEFAULT-PREDICTION**
+
 🎯 **Problem Statement**
 
 Managing credit risk is critical for banks to maintain healthy loan portfolios. This project addresses the challenge of predicting borrower default risk before loan approval by analyzing customer demographics, credit behavior, and financial characteristics.
@@ -60,6 +62,7 @@ The focus was on balancing predictive performance, explainability, and regulator
 ⭐ **Key Takeaway**
 
 This project demonstrates practical credit risk modeling with a strong balance between predictive power and interpretability, aligned with real-world banking standards.
+
 
 
 

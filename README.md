@@ -9,15 +9,12 @@ The focus was on balancing predictive performance, explainability, and regulator
 
 🔍 **Key Data Observations & Handling**
 
-Class imbalance (few defaults) handled using class_weight='balanced'
-
-High correlation between interest rate and sub-grade
-→ Interest rate removed to prevent multicollinearity and data leakage
-
-DTI provided as buckets
-→ Converted to numeric midpoints to preserve monotonic risk behavior
-
-Higher DTI buckets had zero observations, reflecting underwriting cut-offs
+- Class imbalance (few defaults) handled using class_weight='balanced'
+- High correlation between interest rate and sub-grade
+  - Interest rate removed to prevent multicollinearity and data leakage
+- DTI provided as buckets
+  - Converted to numeric midpoints to preserve monotonic risk behavior
+- Higher DTI buckets had zero observations, reflecting underwriting cut-offs
 
 🛠️ **Modeling Steps**
 
@@ -63,5 +60,6 @@ Higher DTI buckets had zero observations, reflecting underwriting cut-offs
 ⭐ **Key Takeaway**
 
 This project demonstrates practical credit risk modeling with a strong balance between predictive power and interpretability, aligned with real-world banking standards.
+
 
 

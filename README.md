@@ -1,65 +1,86 @@
-📊 Credit Risk – Loan Default Prediction
+🎯 Problem Statement
 
-🔍 Overview
+Managing credit risk is critical for banks to maintain healthy loan portfolios. This project addresses the challenge of predicting borrower default risk before loan approval by analyzing customer demographics, credit behavior, and financial characteristics.
 
-Built an interpretable credit risk model to predict the probability of loan default using historical borrower data.
-The project focuses on real-world banking practices, emphasizing model explainability, risk stability, and regulatory alignment.
+🧠 Solution Approach
 
-🎯 Objective
+An interpretable Logistic Regression model was built to estimate the Probability of Default (PD) for each borrower.
+The focus was on balancing predictive performance, explainability, and regulatory suitability for real-world banking use cases.
 
-To help financial institutions:
+🔍 Key Data Observations & Handling
 
-Identify high-risk borrowers early
+Class imbalance (few defaults) handled using class_weight='balanced'
 
-Reduce potential NPAs
+High correlation between interest rate and sub-grade
+→ Interest rate removed to prevent multicollinearity and data leakage
 
-Support risk-based loan approval decisions
+DTI provided as buckets
+→ Converted to numeric midpoints to preserve monotonic risk behavior
 
-🧠 Approach
+Higher DTI buckets had zero observations, reflecting underwriting cut-offs
 
-Used Logistic Regression to estimate Probability of Default (PD)
+🛠️ Modeling Steps
 
-Handled class imbalance using class_weight='balanced'
+Data cleaning and preprocessing
 
-Removed interest rate to prevent multicollinearity and data leakage
+Exploratory Data Analysis (EDA)
 
-Converted DTI buckets into numeric midpoints to preserve risk ordering
+Feature engineering and selection
 
-Standardized features for stable coefficient interpretation
+Handling class imbalance
+
+Feature scaling using StandardScaler
+
+Logistic Regression model training
+
+Model evaluation using ROC-AUC and Recall
+
+Cross-validation for performance stability
+
+Feature importance interpretation using coefficients
 
 📈 Model Performance
 
 Cross-validated ROC-AUC: ~ 70%
 
-Evaluation focused on ROC-AUC and Recall
+Evaluation emphasized ROC-AUC and Recall over accuracy
 
 Model showed stable performance across folds
 
-AUC ~70% is a realistic and acceptable benchmark for interpretable credit risk models.
+AUC ~70% is a realistic benchmark for interpretable credit risk models in banking.
 
-📊 Key Insights
+📊 Feature Importance & Interpretability
 
-Higher DTI and loan amount increase default risk
+Logistic regression coefficients were analyzed to identify key risk drivers
 
-Better credit grades and higher income reduce default risk
+Positive coefficients → increase default risk (e.g., higher DTI, loan amount)
 
-Model coefficients aligned with business intuition
+Negative coefficients → reduce default risk (e.g., better credit grade, higher income)
 
-🏦 Business Value
+Feature behavior aligned with real-world credit risk intuition
 
-Enables early risk identification
+🏦 Business Impact
 
-Supports transparent and explainable credit decisions
+Enables early identification of high-risk borrowers
 
-Suitable for regulated banking environments
+Supports risk-based loan approval decisions
 
-🧰 Tech Stack
+Improves portfolio quality and reduces potential NPAs
 
-Python | Pandas | NumPy | Scikit-learn | Matplotlib | Jupyter Notebook
+Provides transparent and explainable insights for stakeholders
+
+🧰 Tools & Technologies
+
+Python: Pandas, NumPy, Scikit-learn
+
+Modeling: Logistic Regression
+
+Evaluation: ROC-AUC, Cross-Validation
+
+Visualization: Matplotlib, Seaborn
+
+Environment: Jupyter Notebook
 
 ⭐ Key Takeaway
 
-
 This project demonstrates practical credit risk modeling with a strong balance between predictive power and interpretability, aligned with real-world banking standards.
-
-

@@ -1,4 +1,5 @@
 📊 Credit Risk – Loan Default Prediction
+
 🔍 Overview
 
 Built an interpretable credit risk model to predict the probability of loan default using historical borrower data.
@@ -57,5 +58,6 @@ Suitable for regulated banking environments
 Python | Pandas | NumPy | Scikit-learn | Matplotlib | Jupyter Notebook
 
 ⭐ Key Takeaway
+
 
 This project demonstrates practical credit risk modeling with a strong balance between predictive power and interpretability, aligned with real-world banking standards.

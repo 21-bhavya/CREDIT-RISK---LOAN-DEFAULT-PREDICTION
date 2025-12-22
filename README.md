@@ -1,13 +1,13 @@
-🎯 Problem Statement
+🎯 **Problem Statement**
 
 Managing credit risk is critical for banks to maintain healthy loan portfolios. This project addresses the challenge of predicting borrower default risk before loan approval by analyzing customer demographics, credit behavior, and financial characteristics.
 
-🧠 Solution Approach
+🧠 **Solution Approach**
 
 An interpretable Logistic Regression model was built to estimate the Probability of Default (PD) for each borrower.
 The focus was on balancing predictive performance, explainability, and regulatory suitability for real-world banking use cases.
 
-🔍 Key Data Observations & Handling
+🔍 **Key Data Observations & Handling**
 
 Class imbalance (few defaults) handled using class_weight='balanced'
 
@@ -19,7 +19,7 @@ DTI provided as buckets
 
 Higher DTI buckets had zero observations, reflecting underwriting cut-offs
 
-🛠️ Modeling Steps
+🛠️ **Modeling Steps**
 
 Data cleaning and preprocessing
 
@@ -39,7 +39,7 @@ Cross-validation for performance stability
 
 Feature importance interpretation using coefficients
 
-📈 Model Performance
+📈 **Model Performance**
 
 Cross-validated ROC-AUC: ~ 70%
 
@@ -49,7 +49,7 @@ Model showed stable performance across folds
 
 AUC ~70% is a realistic benchmark for interpretable credit risk models in banking.
 
-📊 Feature Importance & Interpretability
+📊 **Feature Importance & Interpretability**
 
 Logistic regression coefficients were analyzed to identify key risk drivers
 
@@ -59,7 +59,7 @@ Negative coefficients → reduce default risk (e.g., better credit grade, higher
 
 Feature behavior aligned with real-world credit risk intuition
 
-🏦 Business Impact
+🏦**Business Impact**
 
 Enables early identification of high-risk borrowers
 
@@ -69,7 +69,7 @@ Improves portfolio quality and reduces potential NPAs
 
 Provides transparent and explainable insights for stakeholders
 
-🧰 Tools & Technologies
+🧰 **Tools & Technologies**
 
 Python: Pandas, NumPy, Scikit-learn
 
@@ -81,6 +81,7 @@ Visualization: Matplotlib, Seaborn
 
 Environment: Jupyter Notebook
 
-⭐ Key Takeaway
+⭐ **Key Takeaway**
 
 This project demonstrates practical credit risk modeling with a strong balance between predictive power and interpretability, aligned with real-world banking standards.
+
